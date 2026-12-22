@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Asociația Patru Lăbuțe - ONG pentru salvarea, îngrijirea și adopția animalelor fără stăpân.">
+    <meta name="keywords" content="ONG animale, adopții câini, adopții pisici, voluntariat, donații, adăpost animale, Patru Lăbuțe">
+    <meta name="author" content="Hațegan Alexia-Victoria">
+    <title>Asociația Patru Lăbuțe | Salvare & Adopții Animale</title>
+  
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+
+<style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            overflow-x: hidden;
+            background-color: #faf7f2;
+        }
+
+        h1, h2, h3, .navbar-brand {
+            font-family: Georgia, "Times New Roman", serif;
+        }
+ 
+        .carusel-img {
+            height: 75vh;
+            min-height: 360px;
+            max-height: 680px;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .card-img-fix {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        
+        .nav-labute {
+            background: linear-gradient(90deg, #fff3e6 0%, #ffe6eb 50%, #e8f4f8 100%);
+            border-bottom: 2px solid #f0c9b2;
+            padding: 12px 16px;
+        }
+
+        .nav-labute .nav-link {
+            color: #3a2e2b;
+            font-weight: 600;
+            border-radius: 999px;
+            padding: 8px 16px;
+            transition: transform 0.15s ease, background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .nav-labute .nav-link:hover {
+            background-color: #ffffff;
+            color: #c84b31;
+            transform: translateY(-1px);
+        }
+
+        .nav-labute .nav-link.active {
+            background-color: #c84b31;
+            color: #f1eded;
+            box-shadow: 0 4px 12px rgba(200, 75, 49, 0.25);
+        }
+
+
+        .footer-labute .accent-coral {
+            color: #f24d2c;
+        }
+
+        .footer-labute a {
+            color: #3a2e2b;
+            transition: color 0.2s ease, transform 0.15s ease;
+        }
+
+        .footer-labute a:hover {
+            color: #c84b31;
+            transform: translateY(-2px);
+        }
+
+        .footer-labute {
+            background: linear-gradient(90deg, #fdcc7d 0%, #e584a1 50%, #dead58 100%);
+            color: #3a2e2b;
+            border-top: 2px solid #e19b65;
+        }
+    </style>
+
+
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg nav-labute sticky-top" aria-label="Navigație principală">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#acasa">Patru Lăbuțe</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meniuONG"
+            aria-controls="meniuONG" aria-expanded="false" aria-label="Comută navigarea">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="meniuONG">
+            <ul class="navbar-nav nav-pills gap-1 mt-2 mt-lg-0">
+                <li class="nav-item"><a class="nav-link active" aria-current="page" href="#acasa">Acasă</a></li>
+                <li class="nav-item"><a class="nav-link" href="#despre">Despre noi</a></li>
+                <li class="nav-item"><a class="nav-link" href="#programe">Programe</a></li>
+                <li class="nav-item"><a class="nav-link" href="#cazuri">Cazuri & Susținere</a></li>
+                <li class="nav-item"><a class="nav-link" href="#voluntariat">Voluntariat</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <header id="acasa">
+        <div id="caruselPatruLabute" class="carousel slide carousel-fade" data-bs-interval="false" data-bs-wrap="true">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#caruselPatruLabute" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#caruselPatruLabute" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#caruselPatruLabute" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#caruselPatruLabute" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                <button type="button" data-bs-target="#caruselPatruLabute" data-bs-slide-to="4" aria-label="Slide 5"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="dog-6816752.jpg" class="d-block w-100 carusel-img" alt="Ilustrație caldă cu șase căței simpatici care așteaptă cuminți în adăpost, în timp ce o voluntară ridică pancarta adopt pe un fundal turcoaz luminos">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded-3 p-3">
+                        <h1 class="display-6 fw-bold">Fiecare lăbuță merită o șansă</h1>
+                        <p>Salvăm, tratăm și pregătim pentru adopție animale abandonate.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="animalute (1).jpg" class="d-block w-100 carusel-img" alt="Cățel roșcat învelit drăgălaș într-un prosop roz, periat cu blândețe după băiță">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded-3 p-3">
+                        <h2 class="h3 fw-bold">Răsfăț și îngrijire la adăpost</h2>
+                        <p>Îi ajutăm să se simtă în siguranță și iubiti încă din prima zi.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="animalute (12).jpg" class="d-block w-100 carusel-img" alt="Pisicuță tigrată ținută în brațe cu grijă, atingând blând mâna care o mângâie">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded-3 p-3">
+                        <h2 class="h3 fw-bold">Adopții responsabile</h2>
+                        <p>Îți oferim consiliere completă pentru o acomodare liniștită acasă.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="animalute (13).jpg" class="d-block w-100 carusel-img" alt="Sală de operație veterinară curată și luminoasă, pregătită pentru intervenții și sterilizări">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded-3 p-3">
+                        <h2 class="h3 fw-bold">Îngrijire medicală și sterilizare</h2>
+                        <p>Colaborăm cu clinici veterinare pentru vaccinări, tratamente și prevenție.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="animalute (3).jpg" class="d-block w-100 carusel-img" alt="Cățel roșcat cu ochi blânzi, uscat cu mănuși moi după baie, pregătit de un cămin cald">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded-3 p-3">
+                        <h2 class="h3 fw-bold">Un cămin temporar până la adopție</h2>
+                        <p>Puii și animalele convalescente își revin mai repede într-un cămin temporar.</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#caruselPatruLabute" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#caruselPatruLabute" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Următor</span>
+            </button>
+        </div>
+    </header>
+
+ 
+<main>
+    <section id="despre" class="py-5">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-6">
+                        <h2 class="mb-3">Despre Asociația Patru Lăbuțe</h2>
+                        <p class="lead">Suntem o organizație non-guvernamentală dedicată protecției animalelor și educației pentru adopții responsabile.</p>
+                        <p>Intervenim în cazuri de abandon, malnutriție sau accidente, asigurând transport de urgență, investigații veterinare, microcipare și reabilitare comportamentală. Fiecare animal intră în evidența noastră cu un plan clar de îngrijire până la găsirea unei familii potrivite.</p>
+                        <p>Credem că schimbarea pe termen lung vine din comunitate: prin campanii de sterilizare gratuită sau subvenționată, ateliere în școli și transparență totală asupra fiecărei donații.</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <img src="animalute (5).jpg" class="img-fluid rounded-4 shadow" alt="Câine mic de talie mică pregătit pentru adopție">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<section id="programe" class="py-5 bg-light">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2>Programele noastre</h2>
+                    <p class="text-muted">Acțiuni concrete care reduc abandonul și îmbunătățesc viața animalelor.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+                            <h3 class="h5 mb-3"><i class="bi bi-shield-plus text-warning me-2"></i>Sterilizări & Sănătate</h3>
+                            <p>Organizăm caravane periodice de sterilizare, deparazitare și vaccinare pentru animalele din zonele vulnerabile și pentru cele aflate în grija familiilor cu venituri reduse.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+                            <h3 class="h5 mb-3"><i class="bi bi-house-heart text-warning me-2"></i>Adopții & Foster</h3>
+                            <p>Evaluăm compatibilitatea dintre familii și animale, oferim contract de adopție transparent și urmărim evoluția fiecărui caz în primele luni.</p>
+                        </div>
+                    </div>
+
+                   <div class="col-md-4">
+                        <div class="p-4 bg-white rounded-3 shadow-sm h-100">
+                            <h3 class="h5 mb-3"><i class="bi bi-book text-warning me-2"></i>Educație civică</h3>
+                            <p>Susținem sesiuni interactive despre empatie, îngrijire preventivă și legislația privind protecția animalelor, încurajând implicarea tinerilor.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> 
+
+
+        <section id="cazuri" class="py-5">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2>Cazuri active și pachete de sprijin</h2>
+                    <p class="text-muted">Poți adopta sau susține direct hrana, tratamentele și adăpostul zilnic.</p>
+                </div>
+                <div class="row g-4">
+
+
+               <div class="col-sm-6 col-lg-3">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="animalute (4).jpg" class="card-img-top card-img-fix" alt="Cățel  prietenos care caută o familie">
+                            <div class="card-body d-flex flex-column">
+                                <div class="mb-2">
+                                    <span class="badge bg-success">Disponibil adopție</span>
+                                </div>
+                                <h3 class="card-title h5">Milo — Adopție sau Sponsor</h3>
+                                <p class="card-text text-muted flex-grow-1">Câine de 2 ani, vaccinat și microcipat, iubitor cu copiii. Contribuție lunară hrană & îngrijire.</p>
+                                <p class="fw-bold fs-5 mb-0">120 lei / lună</p>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="animalute (2).jpg" class="card-img-top card-img-fix" alt="Catelusa tânără aflată în recuperare medicală">
+                            <div class="card-body d-flex flex-column">
+                                <div class="mb-2">
+                                    <span class="badge bg-danger">Urgență medicală</span>
+                                </div>
+                                <h3 class="card-title h5">Luna — Fond tratament</h3>
+                                <p class="card-text text-muted flex-grow-1">Analize de sânge, dietă renală și controale veterinare pentru un cățel salvat de pe stradă.</p>
+                                <p class="fw-bold fs-5 mb-0">200 lei / sesiune</p>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="donate1.jpg" class="card-img-top card-img-fix" alt="donații pentru animale">
+                            <div class="card-body d-flex flex-column">
+                                <div class="mb-2">
+                                    <span class="badge bg-warning text-dark">Campanie activă</span>
+                                </div>
+                                <h3 class="card-title h5">Coșul de iarnă</h3>
+                                <p class="card-text text-muted flex-grow-1">Hrană uscată și umedă, pături termice și suplimente pentru 40 de animale din adăpost.</p>
+                                <p class="fw-bold fs-5 mb-0">150 lei / pachet</p>
+                            </div>
+                        </div>
+                    </div>
+ 
+
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="animalute (9).jpg" class="card-img-top card-img-fix" alt="Câine adult calm care își așteaptă stăpânul">
+                            <div class="card-body d-flex flex-column">
+                                <div class="mb-2">
+                                    <span class="badge bg-primary">Foster deschis</span>
+                                </div>
+                                <h3 class="card-title h5">Rex — Cazare temporară</h3>
+                                <p class="card-text text-muted flex-grow-1">Susținere pentru pensiune-școală și dresaj de bază până la adopția definitivă.</p>
+                                <p class="fw-bold fs-5 mb-0">90 lei / săptămână</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="voluntariat" class="py-5 bg-light">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2>Cum te poți implica</h2>
+                    <p class="text-muted">Nu este nevoie de experiență anterioară — îți oferim training și coordonare.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <h3 class="h5">1. Voluntariat în teren</h3>
+                        <p>Ajuți la plimbări, curățenie ușoară, transport la cabinete veterinare și organizarea târgurilor de adopții în weekend.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h3 class="h5">2. Familie foster</h3>
+                        <p>Găzduiești temporar un cățel sau o pisică (asigurăm hrana și costurile medicale) pentru a-i crește șansele la adopție.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h3 class="h5">3. Comunicare și foto-video</h3>
+                        <p>Realizezi portrete reușite, texte de prezentare și campanii pe rețelele sociale care aduc vizibilitate cazurilor urgente.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h3 class="h5">4. Redirecționare 3,5%  Sponsorizări</h3>
+                        <p>Completezi formularul anual sau susții proiectele noastre prin parteneriate locale, fără costuri suplimentare pentru tine.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<footer id="contact" class="footer-labute py-5">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-4">
+                    <h2 class="h5 accent-coral fw-bold">Asociația Patru Lăbuțe</h2>
+                    <p class="small mb-0">ONG pentru salvare, sterilizare și adopții responsabile de animale.</p>
+                </div>
+                <div class="col-md-4">
+                    <h2 class="h6 text-uppercase accent-coral fw-bold">Contact</h2>
+                    <p class="small mb-1"><i class="bi bi-geo-alt me-2 accent-coral"></i>Str. Avram Iancu nr. 28, Cluj-Napoca</p>
+                    <p class="small mb-1"><i class="bi bi-envelope me-2 accent-coral"></i>contact@patrulabe-ong.ro</p>
+                    <p class="small mb-0"><i class="bi bi-telephone me-2 accent-coral"></i>+40 745 123 456</p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <h2 class="h6 text-uppercase accent-coral fw-bold mb-3">Rețele sociale</h2>
+                    <div class="d-flex gap-3 justify-content-md-end">
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="fs-4" aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="fs-4" aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" class="fs-4" aria-label="TikTok">
+                            <i class="bi bi-tiktok"></i>
+                        </a>
+                        <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="fs-4" aria-label="YouTube">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <hr style="border-color: #da8c5f;" class="my-4">
+            <p class="text-center small mb-0">&copy; 2026 Asociația Patru Lăbuțe. Toate drepturile rezervate.</p>
+        </div>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+   
+
+</body>
+</html>
